@@ -5,9 +5,9 @@
     "staleCheckDays": null
   },
   "ios": {
-    "latestVersion": "1.7.1",
-    "minimumVersion": "1.7.1",
-    "softMinimumVersion": "1.7.1",
+    "latestVersion": "1.8.4",
+    "minimumVersion": "1.8.4",
+    "softMinimumVersion": "1.8.4",
     "storeUrl": null,
     "requiredMessage": "Update to get the latest features.",
     "nudgeMessage": "Smarter food matching and voice logging.",
@@ -17,9 +17,9 @@
     ]
   },
   "android": {
-    "latestVersion": "1.7.1",
-    "minimumVersion": "1.7.1",
-    "softMinimumVersion": "1.7.1",
+    "latestVersion": "1.8.4",
+    "minimumVersion": "1.8.4",
+    "softMinimumVersion": "1.8.4",
     "storeUrl": null,
     "requiredMessage": "Update to get the latest features.",
     "nudgeMessage": "Smarter food matching and voice logging.",
